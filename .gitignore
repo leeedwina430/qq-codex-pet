@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+*.tgz
+npm-debug.log*
+coverage/
+
+# Never publish private source or Hatch Pet working materials.
+IMG_*
+character-*
+qq-hatch-pet-run/
+*.HEIC
+*.heic
